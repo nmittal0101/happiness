@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happiness Project</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+overflow:hidden;
+}
+
+/* floating circles background */
+
+body::before,
+body::after{
+content:"";
+position:absolute;
+width:400px;
+height:400px;
+background:rgba(255,255,255,0.15);
+border-radius:50%;
+filter:blur(60px);
+animation: float 8s infinite alternate;
+}
+
+body::after{
+right:-150px;
+bottom:-150px;
+}
+
+body::before{
+left:-150px;
+top:-150px;
+}
+
+@keyframes float{
+from{transform:translateY(0);}
+to{transform:translateY(40px);}
+}
+
+/* main container */
+
+.container{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+text-align:center;
+max-width:750px;
+animation: fadeIn 2s ease;
+}
+
+/* title */
+
+h1{
+font-size:32px;
+margin-bottom:10px;
+color:#333;
+}
+
+/* message */
+
+.message{
+font-size:18px;
+color:#555;
+margin-bottom:25px;
+line-height:1.6;
+}
+
+/* video */
+
+video{
+width:70%;
+max-width:270px;
+height:auto;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+margin-top:15px;
+}
+
+/* gratitude quote */
+
+.quote{
+margin-top:20px;
+font-size:16px;
+color:#666;
+font-style:italic;
+}
+
+/* animation */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌈 The Happiness Project</h1>
+
+<p class="message">
+Life is not about waiting for happiness to arrive.  
+It is about noticing the little moments that are already beautiful.  
+Stay grateful, stay kind, and never forget to smile. 💙
+</p>
+
+<video autoplay muted loop playsinline>
+<source src="doraemon.mp4" type="video/mp4">
+</video>
+
+<p class="quote">
+"Sometimes the smallest things take the biggest space in our hearts." 💫
+</p>
+
+
+</div>
+
+</body>
+</html>
