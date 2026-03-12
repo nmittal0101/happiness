@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>The Happiness Project</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", sans-serif;
+}
+
+body{
+
+background: linear-gradient(135deg,#667eea,#764ba2);
+padding:40px;
+display:flex;
+justify-content:center;
+
+}
+
+.container{
+
+max-width:700px;
+background:rgba(255,255,255,0.95);
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 20px 50px rgba(0,0,0,0.3);
+
+}
+
+/* TITLE */
+
+h1{
+
+color:#2f80ed;
+font-size:40px;
+margin-bottom:15px;
+
+}
+
+.description{
+
+font-size:18px;
+color:#555;
+line-height:1.6;
+margin-bottom:35px;
+
+}
+
+/* VIDEO */
+
+video{
+
+width:280px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+margin-bottom:25px;
+
+}
+
+/* QUOTE */
+
+.quote{
+
+font-style:italic;
+color:#666;
+margin-bottom:40px;
+font-size:18px;
+
+}
+
+/* FORTUNE TITLE */
+
+.fortune-title{
+
+font-size:32px;
+color:#2f80ed;
+margin-bottom:25px;
+
+}
+
+/* BUTTON */
+
+button{
+
+padding:16px 32px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#ff9a9e,#fad0c4);
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+/* FORTUNE TEXT */
+
+#fortune{
+
+margin-top:30px;
+font-size:22px;
+color:#444;
+min-height:40px;
+transition:1s;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌈 The Happiness Project</h1>
+
+<p class="description">
+
+Life is not about waiting for happiness to arrive.  
+It is about noticing the little moments that are already beautiful.  
+Stay grateful, stay kind, and never forget to smile. 💙
+
+</p>
+
+<!-- VIDEO -->
+
+<video controls>
+<source src="doraemon.mp4" type="video/mp4">
+</video>
+
+<p class="quote">
+
+"Sometimes the smallest things take the biggest space in our hearts." 💫
+
+</p>
+
+<h2 class="fortune-title">🍪 Your Fortune</h2>
+
+<button onclick="generateFortune()">
+Get Your Fortune For The Day ✨
+</button>
+
+<div id="fortune"></div>
+
+</div>
+
+<script>
+
+const fortunes = [
+
+"You are doing better than you think.",
+"A beautiful surprise is waiting for you.",
+"You will make someone smile today.",
+"Believe in yourself. Magic follows.",
+"A new opportunity is closer than you realize.",
+"Your kindness will return to you.",
+"You are stronger than your doubts.",
+"Something wonderful will happen today.",
+"Your dreams are slowly becoming real.",
+"The universe is rooting for you.",
+"A happy moment is coming your way.",
+"You bring light wherever you go."
+
+];
+
+function generateFortune(){
+
+let random = Math.floor(Math.random()*fortunes.length);
+
+document.getElementById("fortune").innerText = fortunes[random];
+
+}
+
+</script>
+
+</body>
+</html>
